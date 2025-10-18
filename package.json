@@ -1,0 +1,17 @@
+{
+  "name": "gold-pump-public-api",
+  "version": "1.0.0",
+  "description": "Public API server for Gold Pump distribution system",
+  "main": "gold-pump-api.js",
+  "scripts": {
+    "start": "node gold-pump-api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "node-fetch": "^2.6.7"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
